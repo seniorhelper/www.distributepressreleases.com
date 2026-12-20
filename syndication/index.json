@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T17:42:07Z",
+  "generated": "2026-12-20T19:18:16Z",
   "feeds": {
     "actionglobalnews": "https://distributepressreleases.com/syndication/actionglobalnews.json",
     "pressreleaseforbusiness": "https://distributepressreleases.com/syndication/pressreleaseforbusiness.json",
@@ -10,6 +10,9 @@
     "besthotelshawaii": "https://distributepressreleases.com/syndication/besthotelshawaii.json"
   },
   "routes": {
+    "painter-hotline-winter-painting-scheduling-guidance": [
+      "coloradowhatsup"
+    ],
     "madwackd-productions-the-earth-movie-official-trailer-presale": [
       "actionglobalnews",
       "pressreleaseforbusiness",

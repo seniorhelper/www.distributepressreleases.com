@@ -199,6 +199,18 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://distributepressreleases.com/releases/painter-hotline-winter-painting-scheduling-guidance/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://distributepressreleases.com/releases/painter-hotline-winter-painting-scheduling-guidance/receipt/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://distributepressreleases.com/releases/madwackd-productions-the-earth-movie-official-trailer-presale/</loc>
     <lastmod>2026-11-09</lastmod>
     <changefreq>yearly</changefreq>
@@ -209,12 +221,6 @@
     <lastmod>2026-11-09</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://distributepressreleases.com/releases/painter-hotline-winter-painting-scheduling-guidance/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://distributepressreleases.com/releases/madwackd-studio-custom-creator-studio-founding-beta/</loc>
@@ -433,6 +439,12 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://distributepressreleases.com/newsrooms/painter-hotline/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://distributepressreleases.com/newsrooms/madwackd-productions/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
@@ -464,12 +476,6 @@
   </url>
   <url>
     <loc>https://distributepressreleases.com/newsrooms/ai-speed-to-leads/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://distributepressreleases.com/newsrooms/painter-hotline/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>

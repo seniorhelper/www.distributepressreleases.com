@@ -29,7 +29,13 @@
         "colorado",
         "affiliated release"
       ],
-      "image": "https://painterhotline.com/images/ph-crew-exterior-work.jpg"
+      "image": "https://painterhotline.com/images/ph-crew-exterior-work.jpg",
+      "attachments": [
+        {
+          "url": "https://distributepressreleases.com/releases/painter-hotline-winter-painting-scheduling-guidance/audio.mp3",
+          "mime_type": "audio/mpeg"
+        }
+      ]
     },
     {
       "id": "https://distributepressreleases.com/releases/madwackd-productions-the-earth-movie-official-trailer-presale/",

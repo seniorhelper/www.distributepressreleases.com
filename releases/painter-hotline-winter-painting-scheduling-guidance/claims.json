@@ -69,6 +69,8 @@
   "artifacts": {
     "html": "https://distributepressreleases.com/releases/painter-hotline-winter-painting-scheduling-guidance/",
     "markdown": "https://distributepressreleases.com/releases/painter-hotline-winter-painting-scheduling-guidance/index.md",
-    "claims": "https://distributepressreleases.com/releases/painter-hotline-winter-painting-scheduling-guidance/claims.json"
+    "claims": "https://distributepressreleases.com/releases/painter-hotline-winter-painting-scheduling-guidance/claims.json",
+    "receipt": "https://distributepressreleases.com/releases/painter-hotline-winter-painting-scheduling-guidance/receipt/",
+    "audio": "https://distributepressreleases.com/releases/painter-hotline-winter-painting-scheduling-guidance/audio.mp3"
   }
 }
