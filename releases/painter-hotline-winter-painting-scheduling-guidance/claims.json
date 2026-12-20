@@ -1,0 +1,74 @@
+{
+  "release": "https://distributepressreleases.com/releases/painter-hotline-winter-painting-scheduling-guidance/",
+  "title": "Painter Hotline Publishes Winter Scheduling Guidance: Interior Painting All Winter, Exterior Work on Mild, Dry Days",
+  "published": "2026-12-20",
+  "modified": "2026-12-20",
+  "publisher": "Distribute Press Releases",
+  "disclosure": "affiliated, not paid",
+  "verification": "Statements are attributed to the subject. Publication is not verification.",
+  "subject": {
+    "name": "Painter Hotline",
+    "type": "Organization",
+    "sameAs": [
+      "https://painterhotline.com/"
+    ]
+  },
+  "industry": "home-services",
+  "region": "colorado",
+  "claims": [
+    {
+      "statement": "Painter Hotline schedules interior painting through the winter months.",
+      "type": "offering",
+      "date": "2026-12-20",
+      "source": "https://distributepressreleases.com/releases/painter-hotline-winter-painting-scheduling-guidance/",
+      "attributedTo": "Painter Hotline"
+    },
+    {
+      "statement": "Painter Hotline schedules exterior painting in winter only on mild, dry days when surface and air temperatures meet the paint manufacturer's label limits.",
+      "type": "policy",
+      "date": "2026-12-20",
+      "source": "https://distributepressreleases.com/releases/painter-hotline-winter-painting-scheduling-guidance/",
+      "attributedTo": "Painter Hotline"
+    },
+    {
+      "statement": "Sherwin-Williams states that its Duration Exterior Acrylic Latex can be applied at temperatures as low as 35°F (source: https://www.sherwin-williams.com/painting-contractors/products/catalog/duration-exterior-acrylic-latex/).",
+      "type": "fact",
+      "date": "2026-12-20",
+      "source": "https://distributepressreleases.com/releases/painter-hotline-winter-painting-scheduling-guidance/",
+      "attributedTo": "Painter Hotline"
+    },
+    {
+      "statement": "Painter Hotline offers $1,000 off interior painting or $1,000 off exterior painting; exceptions apply, with terms at https://painterhotline.com/offers/.",
+      "type": "offering",
+      "date": "2026-12-20",
+      "source": "https://distributepressreleases.com/releases/painter-hotline-winter-painting-scheduling-guidance/",
+      "attributedTo": "Painter Hotline"
+    },
+    {
+      "statement": "Painter Hotline estimates are free and can be done in person or virtually from photos.",
+      "type": "feature",
+      "date": "2026-12-20",
+      "source": "https://distributepressreleases.com/releases/painter-hotline-winter-painting-scheduling-guidance/",
+      "attributedTo": "Painter Hotline"
+    },
+    {
+      "statement": "Painter Hotline provides a written five-year workmanship warranty.",
+      "type": "policy",
+      "date": "2026-12-20",
+      "source": "https://distributepressreleases.com/releases/painter-hotline-winter-painting-scheduling-guidance/",
+      "attributedTo": "Painter Hotline"
+    },
+    {
+      "statement": "Painter Hotline is operated by Search Converts LLC of Denver.",
+      "type": "fact",
+      "date": "2026-12-20",
+      "source": "https://distributepressreleases.com/releases/painter-hotline-winter-painting-scheduling-guidance/",
+      "attributedTo": "Painter Hotline"
+    }
+  ],
+  "artifacts": {
+    "html": "https://distributepressreleases.com/releases/painter-hotline-winter-painting-scheduling-guidance/",
+    "markdown": "https://distributepressreleases.com/releases/painter-hotline-winter-painting-scheduling-guidance/index.md",
+    "claims": "https://distributepressreleases.com/releases/painter-hotline-winter-painting-scheduling-guidance/claims.json"
+  }
+}
