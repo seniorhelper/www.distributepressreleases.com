@@ -391,7 +391,7 @@ def release_html(r, prev_next):
     if r.get("has_audio"):
         audio_block = """      <div class="audio-row" style="margin:1.6rem 0">
         <audio controls preload="none" style="flex:1;min-width:240px" src="%saudio.mp3"></audio>
-        <span style="font-size:.84rem;color:var(--slate-2)">Synthetic narration. <a href="/ai-disclosure/">AI disclosure</a>.</span>
+        <span style="font-size:.84rem;color:#69768f">Synthetic narration. <a href="/ai-disclosure/">AI disclosure</a>.</span>
       </div>""" % r["url"]
         graph[0]["audio"] = {"@type": "AudioObject", "contentUrl": r["url"] + "audio.mp3",
                              "encodingFormat": "audio/mpeg"}
@@ -450,6 +450,9 @@ def release_html(r, prev_next):
 {graph}
 </script>
 {hdr_css}
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<script src="/install.js" defer></script>
 </head>
 <body>
 <a class="sr-only" href="#main">Skip to content</a>
@@ -638,6 +641,9 @@ def receipt_html(r, results):
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&display=swap">
 <link rel="stylesheet" href="/assets/dpr.css">
 {hdr_css}
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<script src="/install.js" defer></script>
 </head>
 <body>
 <header class="site-head"><div class="wrap head-in">
@@ -923,6 +929,9 @@ def releases_index(items):
 {graph}
 </script>
 {hdr_css}
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<script src="/install.js" defer></script>
 </head><body>
 <header class="site-head"><div class="wrap head-in">
   <a class="brand" href="/"><img src="/images/distribute-press-releases-mark.png" alt="" width="52" height="38"><span>Distribute Press Releases</span></a>
@@ -1298,6 +1307,9 @@ HEAD = """<!DOCTYPE html>
 {graph}
 </script>
 {hdr_css}
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<script src="/install.js" defer></script>
 </head>
 <body>
 <a class="sr-only" href="#main">Skip to content</a>

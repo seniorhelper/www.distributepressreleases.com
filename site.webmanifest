@@ -15,15 +15,22 @@
   ],
   "icons": [
     {
-      "src": "/images/distribute-press-releases-favicon.png",
+      "src": "/icons/app-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/app-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/images/distribute-press-releases-apple-touch-icon.png",
-      "sizes": "180x180",
-      "type": "image/png"
+      "src": "/icons/app-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ],
   "shortcuts": [
@@ -39,5 +46,6 @@
       "name": "Start a release",
       "url": "/contact/"
     }
-  ]
+  ],
+  "id": "/"
 }

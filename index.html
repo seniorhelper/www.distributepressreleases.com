@@ -198,6 +198,11 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-NXFKB23X85"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NXFKB23X85');</script>
 <script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<script src="/install.js" defer></script>
+<script src="/lead-send.js" defer></script>
+<style>td .yes{color:#0b7a51}</style>
 </head>
 <body>
 <a class="sr-only" href="#main">Skip to content</a>
@@ -386,7 +391,7 @@
       <span class="mf-p">$99</span>
     </div>
   </div>
-  <p style="font-size:.85rem;color:var(--slate-2);margin-top:.9rem;max-width:70ch">Value figures are our own estimate of what each item costs to buy on its own. They are there to show the shape of the package, not to quote anyone else's rate card.</p>
+  <p style="font-size:.85rem;color:#69768f;margin-top:.9rem;max-width:70ch">Value figures are our own estimate of what each item costs to buy on its own. They are there to show the shape of the package, not to quote anyone else's rate card.</p>
       <div class="btn-row">
         <a class="btn btn-primary btn-lg" href="/contact/">Start a release</a>
         <a class="btn btn-ghost btn-lg" href="/pricing/">Compare plans</a>
@@ -538,6 +543,7 @@
   <div class="stamp">
     <a href="https://eyetoad.com/" rel="nofollow" aria-label="Built by Eye To Ad Media" title="Built by Eye To Ad Media">&#10084;&#65039;</a>
   </div>
+<div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
 </footer>
 <script src="/assets/dpr.js" defer></script>
 <script src="/assets/wire-bot.js" defer></script>

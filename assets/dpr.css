@@ -8,7 +8,7 @@
   --paper:#F6F8FC;
   --surface:#FFFFFF;
   --slate:#58657F;
-  --slate-2:#77839B;
+  --slate-2:#66718a;
   --edge:#DFE5F0;
   --edge-2:#EDF1F8;
   --live:#0C8F5F;
@@ -223,7 +223,7 @@ section{padding:clamp(3rem,7vw,6rem) 0}
 .card p:last-child{margin-bottom:0}
 .card-link{display:block;text-decoration:none;color:inherit;transition:border-color .18s,transform .18s,box-shadow .18s}
 .card-link:hover{border-color:var(--signal);transform:translateY(-3px);box-shadow:var(--shadow-2);color:inherit}
-.card-kicker{font-size:.79rem;font-weight:700;color:var(--slate-2);margin-bottom:.55rem}
+.card-kicker{font-size:.79rem;font-weight:700;color:#69768f;margin-bottom:.55rem}
 
 .note{
   border-left:3px solid var(--signal);background:var(--surface);
@@ -244,7 +244,7 @@ section{padding:clamp(3rem,7vw,6rem) 0}
 .m-row svg{margin-top:.28rem;color:var(--live)}
 .m-t{font-weight:650;font-size:.97rem;line-height:1.4}
 .m-d{font-size:.86rem;color:var(--slate);line-height:1.45;margin-top:.12rem}
-.m-v{font-size:.85rem;color:var(--slate-2);font-variant-numeric:tabular-nums;white-space:nowrap;padding-top:.15rem}
+.m-v{font-size:.85rem;color:#69768f;font-variant-numeric:tabular-nums;white-space:nowrap;padding-top:.15rem}
 .manifest-foot{padding:1.2rem 1.5rem;background:var(--ink);color:#fff;display:flex;flex-wrap:wrap;align-items:baseline;gap:.7rem}
 .manifest-foot .mf-l{color:#A9BEDF;font-size:.9rem}
 .manifest-foot .mf-p{font-size:2rem;font-weight:800;letter-spacing:-.03em;margin-left:auto}

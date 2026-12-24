@@ -80,7 +80,7 @@
       say("Sending\u2026", "");
       var fd = new FormData(form);
       fd.delete("_honey");
-      fetch("https://formsubmit.co/ajax/" + addr, {
+      fetch("https://clients.eyetoad.com/lead/send.php", {
         method: "POST",
         headers: { Accept: "application/json" },
         body: fd
