@@ -513,7 +513,7 @@ def release_html(r, prev_next):
 <footer class="site-foot">
   <div class="wrap">
     <div class="foot-legal" style="border-top:0;margin-top:0">
-      <span>&copy; 2026 Distribute Press Releases. Powered by <a href="https://eyetoad.com/" rel="nofollow">Eye To Ad Media</a>.</span>
+      <span>&copy; 2027 Distribute Press Releases. Powered by <a href="https://eyetoad.com/" rel="nofollow">Eye To Ad Media</a>.</span>
       <a href="/editorial-standards/">Editorial standards</a>
       <a href="/corrections/">Corrections</a>
       <a href="/ai-disclosure/">AI disclosure</a>
@@ -667,7 +667,7 @@ def receipt_html(r, results):
   <p style="margin-top:1.6rem"><a class="btn btn-ghost" href="{url}">Back to the release</a></p>
 </div></section></main>
 <footer class="site-foot"><div class="wrap"><div class="foot-legal" style="border-top:0;margin-top:0">
-  <span>&copy; 2026 Distribute Press Releases.</span>
+  <span>&copy; 2027 Distribute Press Releases.</span>
   <a href="/editorial-standards/">Editorial standards</a><a href="/corrections/">Corrections</a>
 </div></div><div class="stamp"><a href="https://eyetoad.com/" rel="nofollow" title="Built by Eye To Ad Media">&#10084;&#65039;</a></div></footer>
 </body></html>
@@ -711,7 +711,7 @@ def rss(items, self_url, title_suffix=""):
     <language>en-us</language>
     <lastBuildDate>{now}</lastBuildDate>
     <atom:link href="{self}" rel="self" type="application/rss+xml"/>
-    <copyright>2026 {n}</copyright>
+    <copyright>2027 {n}</copyright>
 {items}
   </channel>
 </rss>
@@ -958,7 +958,7 @@ def releases_index(items):
   </div></section>
 </main>
 <footer class="site-foot"><div class="wrap"><div class="foot-legal" style="border-top:0;margin-top:0">
-  <span>&copy; 2026 Distribute Press Releases.</span>
+  <span>&copy; 2027 Distribute Press Releases.</span>
   <a href="/editorial-standards/">Editorial standards</a><a href="/corrections/">Corrections</a><a href="/ai-disclosure/">AI disclosure</a>
 </div></div><div class="stamp"><a href="https://eyetoad.com/" rel="nofollow" title="Built by Eye To Ad Media">&#10084;&#65039;</a></div></footer>
 <script src="/assets/dpr.js" defer></script>
@@ -1331,7 +1331,7 @@ HEAD = """<!DOCTYPE html>
 
 FOOT = """</main>
 <footer class="site-foot"><div class="wrap"><div class="foot-legal" style="border-top:0;margin-top:0">
-  <span>&copy; 2026 Distribute Press Releases. Powered by <a href="https://eyetoad.com/" rel="nofollow">Eye To Ad Media</a>.</span>
+  <span>&copy; 2027 Distribute Press Releases. Powered by <a href="https://eyetoad.com/" rel="nofollow">Eye To Ad Media</a>.</span>
   <a href="/editorial-standards/">Editorial standards</a><a href="/corrections/">Corrections</a><a href="/ai-disclosure/">AI disclosure</a>
   <a href="/network/">Network</a><a href="/newsrooms/">Newsroom directory</a>
 </div></div><div class="stamp"><a href="https://eyetoad.com/" rel="nofollow" title="Built by Eye To Ad Media">&#10084;&#65039;</a></div></footer>
